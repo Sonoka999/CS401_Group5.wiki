@@ -11,7 +11,8 @@ Concept Summary
 
 
 
-Audience/Customer
+Audience/Customer:
+
 As a dog walking tracker app our main demographic of a(n) audience/customer would be dog owners. As a dog owner you may want to keep track of the number, distance, length, and many more statistics about your walks with your pet. The app's services and features would be perfect for any pet owner who wants an easy way to keep track of their pets statistics. 
 
 Background
