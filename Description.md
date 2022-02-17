@@ -43,18 +43,14 @@ Giving the user the option to pay a small fee to have access to premium options 
 
 ## **Design - Detailed Design**
 ![ex4Uml.png](https://github.com/Sonoka999/CS401_Group5/blob/main/ex4Uml.png)
-Break down the design of the SW System into modules, give a system diagram.  Describe each module.
-
-
-
+The user, on startup, should be able to login or register an account. Through this account, they should be able to set goals and track statistics for steps, mileage, calories, distance, and dogs registered. They should also be able to do this for each individual dog they have. Through their account, they can begin tracking by starting a walk for a dog. Upon the end of this walk, they should make an instance of Record, a record of the walk which will be kept in the account as well. The user can also log out.
 
 ## **Related Work**
-- research into similar products/projects.
-
+Similar apps include Wag and Rover, dog walking apps that allows users to request other users to walk their dogs for them. They also include additional functionality like dog-sitting and boarding.
 
 ## **Frameworks/Services/Cloud/Backends**
-- Discuss any frameworks or services that may be used
-- Discuss any cloud or backend services needed
+We will definitely need some sort of GPS functionality. The android library should have GPS functionality for what we need.
+Other than that, we might want to store our database on something like AWS or Firebase. 
 
 
 ## **Testing**
