@@ -16,6 +16,7 @@ Audience/Customer:
 As a dog walking tracker app our main demographic of a(n) audience/customer would be dog owners. As a dog owner you may want to keep track of the number, distance, length, and many more statistics about your walks with your pet. The app's services and features would be perfect for any pet owner who wants an easy way to keep track of their pets statistics. 
 
 Background
+
 The U.S Department of Health and Human services recommends 150 minutes a week of moderate-intensity exercise. To keep a healthy regime for your pet our app can be used to help keep track of your pets statistics. Using hardware in your Android phone our app will be able to keep track of these statistics for you. 
 
 Application Cost and Projected success (optional)
