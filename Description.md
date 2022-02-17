@@ -19,7 +19,8 @@ Background
 - any background information necessary to understand the project
 
 Application Cost and Projected success (optional)
-- tell me what you will charge for this development or cost to customers.  Potentially describe any monetization schemes (like advertising or in-app purchases if a mobile application).
+
+Giving the user the option to pay a small fee to have access to premium options within the app such as having access to more pet slots. Advertising within the app will be an option for monetization also, and having a premium account would remove the in app advertisements. 
 
 
 Interface Mockups
