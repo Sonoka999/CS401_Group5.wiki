@@ -46,8 +46,7 @@ Frameworks/Services/Cloud/Backends
 
 
 Testing
-- discuss how testing will be performed
-
+We will experiment by setting a specific number of steps to walk as a goal.  For instance, Jonas wants to set a goal to walk at least one hundred steps from house one to house two. Once he stops in the middle of his tracks, the app stops counting. At the end of the day, the results of the total amount of steps show up in the "stats" section of the app.
 
 Schedule
 - give overview of schedule
