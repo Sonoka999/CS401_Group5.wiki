@@ -62,4 +62,5 @@ We will experiment by setting a specific number of steps to walk as a goal.  For
 
 
 ## **Dependencies**
-- list any necessary dependencies for this work to be completed. (i.e. collection of data, etc).
+Various android libraries including GPS, etc.
+Firebase 
