@@ -7,7 +7,12 @@ Date:________________
 Status: _________________
 
 Concept Summary
-- a few paragraphs on purpose of project
+
+This app’s core function is to help keep track of a dog owner’s pet health by allowing said owner to track information about their pet’s daily walking routine. This app will allow a user to track the distance of individual walks by starting and stopping a “tracking” function that will enable the app to keep record of the distance walked during a walking session with their dog. After enabling said tracking function the app will catalog information gathered while on the walk(s) to compile a page of data for statistical analysis that will give the user useful information on their dog walking routine. 
+
+This app will allow a user to set personal walking goals for their animal that will be kept track of by the app and allow the user to see statistics on all goals, previous and current. In this regard the user will be able to monitor their dog’s health more easily by setting goals that help to keep their animal in good health.
+ 
+The statistical analysis that the app will provide will allow the user to keep a historical record of all previous walks that have been tracked while using the app, which will allow the user to readily understand the history of their walks and give the user a better understanding of their and their animal’s walking habits. In this way the app will provide useful statistical information that the user can refer to when necessary.
 
 
 
@@ -25,12 +30,15 @@ Giving the user the option to pay a small fee to have access to premium options 
 
 
 Interface Mockups
-(for projects that have a presentation layer/ GUI)
+
+![Dog Walk Tracker App Complete](https://user-images.githubusercontent.com/57681338/154540136-7614b7b1-6eb9-48f6-90d2-6fbff5bd0393.jpeg)
 
 
 
 Design - Use Case Diagram(s)  
-for all the important use cases show use case diagrams
+
+![Dog Walk App Use-Case Diagram Complete](https://user-images.githubusercontent.com/57681338/154540207-e142b8d2-5f9b-48b4-9f72-806846151719.jpeg)
+
 
 
 Design - Detailed Design
