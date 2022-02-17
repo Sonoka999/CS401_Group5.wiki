@@ -42,7 +42,7 @@ Giving the user the option to pay a small fee to have access to premium options 
 
 
 ## **Design - Detailed Design**
-![ex4Uml.png]
+![ex4Uml.png](https://github.com/Sonoka999/CS401_Group5/blob/main/ex4Uml.png)
 Break down the design of the SW System into modules, give a system diagram.  Describe each module.
 
 
