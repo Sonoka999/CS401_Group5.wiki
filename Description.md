@@ -42,7 +42,7 @@ Giving the user the option to pay a small fee to have access to premium options 
 
 
 ## **Design - Detailed Design**
-![ex4Uml.png](https://github.com/Sonoka999/CS401_Group5/blob/main/ex4Uml.png)
+I will link the image here in a second.
 The user, on startup, should be able to login or register an account. Through this account, they should be able to set goals and track statistics for steps, mileage, calories, distance, and dogs registered. They should also be able to do this for each individual dog they have. Through their account, they can begin tracking by starting a walk for a dog. Upon the end of this walk, they should make an instance of Record, a record of the walk which will be kept in the account as well. The user can also log out.
 
 ## **Related Work**
