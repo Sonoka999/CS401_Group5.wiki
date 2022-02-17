@@ -35,7 +35,7 @@ Giving the user the option to pay a small fee to have access to premium options 
 
 
 
-## **Design - Use Case Diagram(s)  **
+## **Design - Use Case Diagram(s)**
 
 ![Dog Walk App Use-Case Diagram Complete](https://user-images.githubusercontent.com/57681338/154540207-e142b8d2-5f9b-48b4-9f72-806846151719.jpeg)
 
